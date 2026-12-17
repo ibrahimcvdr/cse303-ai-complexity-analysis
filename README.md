@@ -2,11 +2,11 @@
 
 Konu 2 (Deep Learning), veri seti CIFAR-10, donanım MacBook Pro M3 (GPU = MPS).
 
-## Modeller (karmaşıklık sırasıyla)
+## Modeller (deneyde kullanılan sırayla)
 | Model | Parametre | MACs / görüntü |
 |---|---|---|
-| SmallCNN | 25.626 | 1,6 M |
 | MLP | 1.707.274 | 1,7 M |
+| SmallCNN | 25.626 | 1,6 M |
 | MediumCNN | 814.570 | 39,2 M |
 | ResNet18 | 11.173.962 | 555,4 M |
 
@@ -17,7 +17,7 @@ Terminalde proje klasörüne geçin:
 cd ~/Desktop/cse303_dl_project
 ```
 
-**1) Hızlı deneme (~1 dk).** Her şeyin çalıştığını kontrol eder, sonuçlar `results_quick/` klasörüne yazılır.
+**1) Hızlı deneme (~2–3 dk).** Her şeyin çalıştığını kontrol eder, sonuçlar `results_quick/` klasörüne yazılır.
 ```bash
 .venv/bin/python run_experiments.py --quick
 ```
